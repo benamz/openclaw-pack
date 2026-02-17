@@ -1,0 +1,30 @@
+[submodule "repos/openclaw"]
+	path = repos/openclaw
+	url = https://github.com/openclaw/openclaw
+[submodule "repos/clawhub"]
+	path = repos/clawhub
+	url = https://github.com/openclaw/clawhub
+[submodule "repos/nix-openclaw"]
+	path = repos/nix-openclaw
+	url = https://github.com/openclaw/nix-openclaw
+[submodule "repos/openclaw-ansible"]
+	path = repos/openclaw-ansible
+	url = https://github.com/openclaw/openclaw-ansible
+[submodule "repos/awesome-openclaw-skills"]
+	path = repos/awesome-openclaw-skills
+	url = https://github.com/VoltAgent/awesome-openclaw-skills
+[submodule "repos/python-telegram-bot"]
+	path = repos/python-telegram-bot
+	url = https://github.com/python-telegram-bot/python-telegram-bot
+[submodule "repos/fastapi"]
+	path = repos/fastapi
+	url = https://github.com/fastapi/fastapi
+[submodule "repos/pydantic"]
+	path = repos/pydantic
+	url = https://github.com/pydantic/pydantic
+[submodule "repos/requests"]
+	path = repos/requests
+	url = https://github.com/psf/requests
+[submodule "repos/fastapi-docker"]
+	path = repos/fastapi-docker
+	url = https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker
